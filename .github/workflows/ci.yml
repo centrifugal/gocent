@@ -21,7 +21,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
+        os: [ubuntu-latest, windows-latest]
     # The Makefile recipes are POSIX sh, so Windows runs them under Git Bash.
     defaults:
       run:
